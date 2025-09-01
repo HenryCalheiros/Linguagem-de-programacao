@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="AULA25_08.jnlp">
+  <information>
+    <title>AULA25_08</title>
+    <vendor>2830482411035</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="AULA25_08.jar" size="12440" download="eager" />
+  </resources>
+  <application-desc main-class="aula25_08.NewJFrame"  name="AULA25_08" >
+  </application-desc>
+  <update check="always"/>
+</jnlp>
